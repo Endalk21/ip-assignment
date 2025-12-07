@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Final Field Selection — HU-FASES</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">HU-FASES</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <h2>Final Field Selection</h2>
+    <form id="finalForm">
+      <label>Choice #1
+        <select id="choice1" required></select>
+      </label>
+      <label>Choice #2
+        <select id="choice2" required></select>
+      </label>
+      <label>Choice #3
+        <select id="choice3" required></select>
+      </label>
+      <div class="row">
+        <button class="btn" type="submit">Save Choices</button>
+        <a class="btn ghost" href="dashboard.html">Cancel</a>
+      </div>
+      <p class="note" id="final_msg"></p>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

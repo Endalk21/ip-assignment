@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Department — HU-FASES</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">HU-FASES</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <h2 id="deptTitle">Department</h2>
+
+    <div class="tabs">
+      <button class="tabbtn active" data-tab="intro">Introduction</button>
+      <button class="tabbtn" data-tab="background">Background</button>
+      <button class="tabbtn" data-tab="work">Workplaces</button>
+      <button class="tabbtn" data-tab="cutoff">Cutting Points</button>
+      <button class="tabbtn" data-tab="capacity">Student Capacity</button>
+    </div>
+
+    <section id="tabContent" class="tabcontent">
+      <!-- content loaded by JS -->
+    </section>
+
+    <div style="margin-top:1rem">
+      <a class="btn" id="backBtn" href="dashboard.html">Back</a>
+      <a class="btn ghost" id="chooseBtn" href="final_choice.html">Choose this Department</a>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

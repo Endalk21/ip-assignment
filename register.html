@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Register — HU-FASES</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">HU-FASES</div>
+    <nav>
+ 
+      <a href="register.html">Register</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <h2>Register a new account</h2>
+
+    <form id="registerForm">
+      <label>Full name
+        <input id="reg_name" required />
+      </label>
+
+      <label>Student ID (auto) — format <code>NASCR####/##</code>
+        <div class="row">
+          <input id="reg_id" placeholder="NASCR____/__" maxlength="12" />
+        
+        </div>
+      </label>
+
+      <label>Password
+        <input id="reg_pass" type="password" required />
+      </label>
+
+      <div class="row">
+        <button class="btn" type="submit">Register</button>
+        <a class="btn ghost" href="login.html">Go to Login</a>
+      </div>
+      <p class="note" id="reg_msg"></p>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

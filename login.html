@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Login — HU-FASES</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">HU-FASES</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label>Student ID
+        <input id="login_id" required />
+      </label>
+      <label>Password
+        <input id="login_pass" type="password" required />
+      </label>
+
+      <div class="row">
+        
+        <button class="btn" type="submit">Login</button>
+        <a class="btn ghost" href="homepage.html">Back Home</a>
+      </div>
+      <p class="note" id="login_msg"></p>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
