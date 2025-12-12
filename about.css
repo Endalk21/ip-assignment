@@ -1,0 +1,132 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    margin: 0;
+    padding: 0;
+    color: #0f172a;
+}
+/* NAVBAR BASE */
+.navbar {
+    width: 100%;
+    background: #2563eb;
+    padding: 12px 0;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* DESKTOP MENU */
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 6px 10px;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    background: rgba(255, 255, 255, 0.22);
+    border-radius: 6px;
+}
+
+/* MOBILE TOGGLE */
+.nav-toggle {
+    font-size: 26px;
+    cursor: pointer;
+    display: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: #1e40af;
+        width: 200px;
+        flex-direction: column;
+        padding: 15px;
+        display: none;
+        border-radius: 6px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.about-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 2rem;
+}
+
+.lead {
+    font-size: 1.1rem;
+    color: #475569;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-top: 25px;
+    color: #1e3a8a;
+}
+
+.features li {
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+footer.footer {
+    text-align: center;
+    background: #1e40af;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .about-card {
+        padding: 20px;
+    }
+    h1 {
+        font-size: 1.6rem;
+    }
+}

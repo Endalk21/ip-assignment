@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Contact — HU-FASES</title>
+<link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <!-- NAVIGATION BAR -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">HU-FASES</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+
+        <div class="nav-toggle" id="navToggle">
+            ☰
+        </div>
+    </div>
+</nav>
+<!-- END NAVIGATION BAR -->
+
+   
+  <div class="container">
+    <div class="card" role="region" aria-labelledby="contact-title">
+      <h1 id="contact-title">Contact HU-FASES</h1>
+      <p class="lead">Have a question or need help? Send us a message and we'll get back to you within 2 working days.</p>
+
+      <form id="contactForm" novalidate>
+        <div class="row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Your full name" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@university.edu" required />
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone (optional)</label>
+            <input id="phone" name="phone" type="text" placeholder="+251 9xx xxx xxx" />
+          </div>
+        </div>
+
+        <div style="margin-bottom:12px;">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject" required>
+            <option value="">— choose a subject —</option>
+            <option>General orientation</option>
+            <option>Department cut points</option>
+        
+            <option>Technical / website issue</option>
+            <option>What content add?</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+        </div>
+
+        <div class="actions">
+          <button id="sendBtn" type="submit">Send message</button>
+          <div class="hint">We respect your privacy — your data will only be used to reply.</div>
+        </div>
+
+        <div id="response" aria-live="polite"></div>
+        <p class="note">If you prefer, you can also contact the university helpdesk at <strong>support@hawassa.edu.et</strong> or call <strong>+251-23-12-1212</strong>.</p>
+      </form>
+    </div>
+  </div>
+
+
+</body>
+</html>

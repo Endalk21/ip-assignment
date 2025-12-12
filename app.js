@@ -5,71 +5,106 @@
 
 // ---------- Data used in department pages ----------
 const DEPARTMENTS = {
-  "IS": {
-    title: "Information Systems",
-    intro: "The Information Systems (IS) Department is essential for harnessing technology to optimize business operations...",
-    background: "Prospective students should have a foundational understanding of computer science, business operations...",
-    work: "IS professionals can find opportunities in finance, healthcare, government. Salary: 10,000-15,000 ETB.",
-    cutoff: "2015 male 2.94 / female 1.86, 2016 male 2.8 / female 1.8",
-    capacity: "2015: 70 students, 2016: 140 students"
-  },
-  "IT": {
-    title: "Information Technology",
-    intro: "Information Technology involves the use of computers and telecommunications to store, retrieve...",
-    background: "Good understanding of networks and basic programming.",
-    work: "Network engineers, system admins. Salary: 12,000-16,000 ETB.",
-    cutoff: "2015 male 3.01 / female 1.77, 2016 male 2.9 / female 1.73",
-    capacity: "2015: 100, 2016:120"
-  },
+ 
   "CS": {
-    title: "Computer Science",
-    intro: "Computer Science is the study of computers and computational systems...",
-    background: "Strong mathematics and problem-solving skills required.",
-    work: "Software developers, data scientists. Salary: 15,000-20,000 ETB.",
-    cutoff: "2015 male 3.37 / female 1.81, 2016 male 3.15 / female 1.72",
-    capacity: "2015: 50, 2016:210"
+    "title": "Computer Science",
+    "intro": "Computer Science is the study of computers and computational systems.",
+    "background": "Strong mathematics and problem-solving skills required.",
+    "work": "Software developers, data scientists. Salary: 15,000-20,000 ETB.",
+    "cutoff": "2015 male 3.37 / female 1.81, 2016 male 3.15 / female 1.72",
+    "capacity": "2015: 50, 2016: 210"
   },
   "ECE": {
-    title: "Electrical & Computer Engineering",
-    intro: "ECE combines electrical engineering and computer science to develop computer systems...",
-    background: "Physics and mathematics strong background.",
-    work: "Hardware engineers, embedded systems developers. Salary: 20,000-30,000 ETB.",
-    cutoff: "2015 male 3.63 / female 2.43, 2016 male 3.3 / female 2.2",
-    capacity: "2015: 40, 2016:140"
+    "title": "Electrical and Computer Engineering",
+    "intro": "ECE combines electrical engineering and computer science to develop computer systems.",
+    "background": "Strong physics and mathematics background.",
+    "work": "Hardware engineers, embedded systems developers. Salary: 20,000-30,000 ETB.",
+    "cutoff": "2015 male 3.63 / female 2.43, 2016 male 3.3 / female 2.2",
+    "capacity": "2015: 40, 2016: 140"
   },
   "BME": {
-    title: "Biomedical Engineering",
-    intro: "Biomedical Engineering applies engineering principles to the medical field...",
-    background: "Biology and physics foundations.",
-    work: "Medical device designers, clinical engineers. Salary: 18,000-25,000 ETB.",
-    cutoff: "2015 male 3.46 / female 1.90, 2016 male 3.00 / female 1.72",
-    capacity: "2015: 40, 2016:40"
+    "title": "Biomedical Engineering",
+    "intro": "Biomedical Engineering applies engineering principles to the medical field.",
+    "background": "Foundations in biology and physics.",
+    "work": "Medical device designers, clinical engineers. Salary: 18,000-25,000 ETB.",
+    "cutoff": "2015 male 3.46 / female 1.90, 2016 male 3.00 / female 1.72",
+    "capacity": "2015: 40, 2016: 40"
+  },
+  "IS": {
+    "title": "Information Systems",
+    "intro": "The Information Systems (IS) Department is essential for harnessing technology to optimize business operations.",
+    "background": "Prospective students should have a foundational understanding of computer science and business operations.",
+    "work": "IS professionals can find opportunities in finance, healthcare, and government. Salary: 10,000-15,000 ETB.",
+    "cutoff": "2015 male 2.94 / female 1.86, 2016 male 2.8 / female 1.8",
+    "capacity": "2015: 70 students, 2016: 140 students"
+  },
+  "IT": {
+    "title": "Information Technology",
+    "intro": "Information Technology involves the use of computers and telecommunications to store and retrieve data.",
+    "background": "Good understanding of networks and basic programming.",
+    "work": "Network engineers, system admins. Salary: 12,000-16,000 ETB.",
+    "cutoff": "2015 male 3.01 / female 1.77, 2016 male 2.9 / female 1.73",
+    "capacity": "2015: 100, 2016: 120"
+  },
+  "CS-DAYE": {
+    "title": "Computer Science – Daye Campus",
+    "intro": "Daye Campus offers a specialized Computer Science program focusing on applied computing.",
+    "background": "Strong foundation in mathematics and programming recommended.",
+    "work": "Software developers, IT consultants. Salary: TBD",
+    "cutoff": "TBD",
+    "capacity": "TBD"
+  },
+  "EME": {
+    "title": "Electromechanical Engineering",
+    "intro": "Electromechanical Engineering integrates electrical and mechanical systems.",
+    "background": "Knowledge in physics, mathematics, and mechanics required.",
+    "work": "Automation engineers, robotics specialists. Salary: TBD",
+    "cutoff": "TBD",
+    "capacity": "TBD"
   },
   "CIV": {
-    title: "Civil Engineering",
-    intro: "Civil Engineering involves design and maintenance of infrastructure...",
-    background: "Maths and structural analysis knowledge.",
-    work: "Project managers, structural engineers. Salary: 15,000-20,000 ETB.",
-    cutoff: "2015 male 2.86 / female 1.81, 2016 male 2.6",
-    capacity: "2015: 90, 2016:70"
+    "title": "Civil Engineering",
+    "intro": "Civil Engineering involves the design and maintenance of infrastructure.",
+    "background": "Knowledge in mathematics and structural analysis.",
+    "work": "Project managers, structural engineers. Salary: 15,000-20,000 ETB.",
+    "cutoff": "2015 male 2.86 / female 1.81, 2016 male 2.6",
+    "capacity": "2015: 90, 2016: 70"
   },
-  "MEC": {
-    title: "Mechanical Engineering",
-    intro: "Mechanical Engineering focuses on the design, analysis, and manufacturing of mechanical systems.",
-    background: "Thermodynamics, fluid mechanics knowledge helps.",
-    work: "Design engineers, production managers. Salary: 18,000-28,000 ETB.",
-    cutoff: "2015 male 2.35, 2016 male 2.35",
-    capacity: "2015: 90, 2016:35"
+  "CHE": {
+    "title": "Chemical Engineering",
+    "intro": "Chemical Engineering focuses on chemical processes for industrial applications.",
+    "background": "Strong chemistry and mathematics knowledge.",
+    "work": "Process engineers, chemical plant managers. Salary: TBD",
+    "cutoff": "TBD",
+    "capacity": "TBD"
   },
-  "CONST": {
-    title: "Construction Management",
-    intro: "Construction Management involves planning and overseeing construction projects.",
-    background: "Project management and construction methods knowledge.",
-    work: "Construction companies. Salary: 12,000-18,000 ETB.",
-    cutoff: "2015 male 2.57 / female 1.98, 2016 male 2.3",
-    capacity: "2015: 50, 2016:30"
+  "ME": {
+    "title": "Mechanical Engineering",
+    "intro": "Mechanical Engineering focuses on the design, analysis, and manufacturing of mechanical systems.",
+    "background": "Thermodynamics and fluid mechanics knowledge helps.",
+    "work": "Design engineers, production managers. Salary: 18,000-28,000 ETB.",
+    "cutoff": "2015 male 2.35, 2016 male 2.35",
+    "capacity": "2015: 90, 2016: 35"
+  },
+  "CTM": {
+    "title": "Construction Technology & Management",
+    "intro": "CTM involves planning, executing, and managing construction projects efficiently.",
+    "background": "Knowledge of construction methods and project management required.",
+    "work": "Construction managers, site supervisors. Salary: TBD",
+    "cutoff": "for male 2.5",
+    "capacity": "TBD"
+  },
+
+  "UPD": {
+    "title": "Urban Planning & Design",
+    "intro": "Urban Planning & Design focuses on developing sustainable and functional urban environments.",
+    "background": "Strong understanding of architecture, urban studies, and geography.",
+    "work": "Urban planners, city designers. Salary: TBD",
+    "cutoff": "TBD",
+    "capacity": "TBD"
   }
-};
+}
+
 
 // ---------- Utility functions ----------
 function $(s){return document.querySelector(s)}
@@ -210,4 +245,82 @@ document.addEventListener('DOMContentLoaded', function(){
   });
 
   // Department links: nothing else
+});
+
+//contact page
+//navigation bar
+document.getElementById("navToggle").addEventListener("click", () => {
+    document.getElementById("navLinks").classList.toggle("show");
+});
+
+
+(function(){
+  const form = document.getElementById('contactForm');
+  const sendBtn = document.getElementById('sendBtn');
+  const responseEl = document.getElementById('response');
+
+  function showMessage(text, type='success'){
+    responseEl.innerHTML = '';
+    const div = document.createElement('div');
+    div.className = 'msg ' + (type === 'success' ? 'success' : 'error');
+    div.textContent = text;
+    responseEl.appendChild(div);
+  }
+
+  function validateEmail(email){
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  }
+
+  form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    responseEl.innerHTML = '';
+
+    const name = form.name.value.trim();
+    const email = form.email.value.trim();
+    const phone = form.phone.value.trim();
+    const subject = form.subject.value;
+    const message = form.message.value.trim();
+
+    if (!name) return showMessage('Please enter your name.', 'error');
+    if (!email || !validateEmail(email)) return showMessage('Please enter a valid email address.', 'error');
+    if (!subject) return showMessage('Please choose a subject.', 'error');
+    if (!message || message.length < 10) return showMessage('Please write a message (at least 10 characters).', 'error');
+
+    sendBtn.disabled = true;
+    sendBtn.textContent = 'Sending...';
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify({name,email,phone,subject,message, source: 'HU-FASES Contact Page'})
+      });
+
+      if (!res.ok) {
+        const err = await res.json().catch(()=>({error:'Server error'}));
+        throw new Error(err.error || 'Server error');
+      }
+
+      const data = await res.json();
+      showMessage(data.message || 'Message sent — thank you!');
+      form.reset();
+    } catch (err) {
+      showMessage('Failed to send message — ' + err.message, 'error');
+      console.error(err);
+    } finally {
+      sendBtn.disabled = false;
+      sendBtn.textContent = 'Send message';
+    }
+  });
+})();
+//about us page
+
+document.addEventListener("DOMContentLoaded", () => {
+    const card = document.querySelector(".about-card");
+    card.style.opacity = 0;
+    card.style.transition = "opacity 1s ease";
+
+    setTimeout(() => {
+        card.style.opacity = 1;
+    }, 100);
 });
